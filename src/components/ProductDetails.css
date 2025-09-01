@@ -1,0 +1,13 @@
+.details h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+}
